@@ -1,4 +1,4 @@
-app="NGINX-GATEWAY"
+app="nginx-gateway"
 primary_region="dfw"
 
 [build]
