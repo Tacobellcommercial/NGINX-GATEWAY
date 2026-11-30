@@ -13,3 +13,6 @@ primary_region="dfw"
 [[vm]]
 	size="shared-cpu-4x"
 	memory="1gb"
+
+[deploy]
+  ha = false
