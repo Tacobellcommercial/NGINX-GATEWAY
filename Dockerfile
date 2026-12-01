@@ -1,6 +1,6 @@
 FROM node:20-alpine
 
-RUN apk add --no-cache nginx git
+RUN apk add --no-cache nginx git python3 make g++
 
 WORKDIR /apps
 
