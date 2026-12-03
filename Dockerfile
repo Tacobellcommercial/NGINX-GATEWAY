@@ -8,8 +8,9 @@ WORKDIR /apps
 RUN git clone https://github.com/Tacobellcommercial/clearview-health /apps/site1 && cd /apps/site1 && npm install --omit=dev
 RUN git clone https://github.com/Tacobellcommercial/sign-language-demo-website /apps/site2 && cd /apps/site2 && npm install --omit=dev
 RUN git clone https://github.com/Tacobellcommercial/coach-outdoor /apps/site3 && cd /apps/site3 && npm install --omit=dev
-RUN git clone https://github.com/Tacobellcommercial/updated-personal-website /apps/site4 && cd /apps/site4 && npm install --omit=dev
-RUN git clone https://github.com/Tacobellcommercial/innovation-hub /apps/site5 && cd /apps/site5 && npm install --omit=dev
+RUN git clone https://github.com/Tacobellcommercial/innovation-hub /apps/site4 && cd /apps/site4 && npm install --omit=dev
+RUN git clone https://github.com/Tacobellcommercial/updated-personal-website /apps/site5 && cd /apps/site5 && npm install --omit=dev
+
 
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY start.sh /start.sh
